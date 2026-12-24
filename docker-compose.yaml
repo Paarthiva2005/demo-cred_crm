@@ -1,6 +1,5 @@
 services:
   postgres:
-    # alpine accepts the Windows timezone name Asia/Calcutta
     image: postgres:16-alpine
     container_name: demo-postgres
     restart: unless-stopped
